@@ -1,104 +1,135 @@
 # Hi, I'm Eya Hammar 👋
 
-🎓 Engineering Student in Computer Networks & Telecommunications at INSAT (Expected 2027)  
-🤖 AI / MLOps Enthusiast | DevOps & Software Engineering Student  
-☁️ Focused on building scalable, cloud-native and AI-powered systems  
+**AI Engineer (Aspiring) | MLOps & DevOps Engineer | Cloud & Distributed Systems Enthusiast**  
+ INSAT Engineering Student – Computer Networks & Telecommunications (Expected 2027)
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-I am passionate about building intelligent systems, with hands-on experience in machine learning, software engineering, and automation.
+I am an engineering student focused on building **scalable AI systems, MLOps pipelines, and cloud-native applications**.
 
-I enjoy designing end-to-end systems that connect data, models, and deployment, and exploring agentic AI and automation workflows.
+I specialize in designing and deploying **end-to-end machine learning systems**, integrating:
+- Data pipelines
+- Model training & evaluation
+- Production deployment
+- Monitoring & automation
 
----
-
-## 🧠 Core Interests
-- AI Systems & Agentic AI (Second Brain / RAG systems)
-- MLOps pipelines & model deployment
-- DevOps & Cloud-native infrastructure
-- Real-time data systems & anomaly detection
-- Security & observability in distributed systems
+I am particularly interested in **Agentic AI systems, distributed architectures, and DevOps automation**.
 
 ---
 
-## 🛠️ Tech Stack
+##  Core Expertise
 
-**Languages:** Python, Java, C/C++, JavaScript, Bash, Solidity  
-**AI / ML:** Scikit-learn, Pandas, NumPy, LLMs, RAG, Embeddings, LangGraph, LangSmith  
-**MLOps:** MLflow, Jenkins, CI/CD pipelines, model deployment  
-**Backend:** FastAPI, Flask, NestJS, Spring Boot  
-**Frontend:** React, Angular, Bootstrap  
-**DevOps & Cloud:** Docker, Kubernetes, GitHub Actions, Vagrant  
-**Databases:** PostgreSQL, ChromaDB  
-**Blockchain:** Solidity, Ethereum, ethers.js  
-**Tools:** Git, Linux, REST APIs  
+![AI](https://img.shields.io/badge/AI-LLMs%20%7C%20RAG%20%7C%20Embeddings-blue)
+![MLOps](https://img.shields.io/badge/MLOps-MLflow%20%7C%20CI/CD-orange)
+![DevOps](https://img.shields.io/badge/DevOps-Docker%20%7C%20Kubernetes-blue)
+![Backend](https://img.shields.io/badge/Backend-FastAPI%20%7C%20NestJS-green)
 
----
 
-## 📌 Featured Projects
-
-### 🧠 Second Brain AI Agent (RAG System)
-- Agentic AI system to manage and retrieve personal knowledge
-- Semantic search using vector databases
-- LLM-based classification & structured note organization
-- LangGraph orchestration + LangSmith evaluation
-- FastAPI + React full-stack implementation
+- Artificial Intelligence & Machine Learning Systems  
+- MLOps & Model Lifecycle Automation  
+- Agentic AI & RAG Architectures  
+- Cloud-Native & Distributed Systems  
+- Real-Time Data Streaming & Anomaly Detection  
+- Backend Engineering & API Design  
+- DevOps, CI/CD, Infrastructure Automation  
+- Security & Observability
 
 ---
 
-### ⚡ SentinelML – Real-Time Anomaly Detection
-- End-to-end **MLOps pipeline** for transaction anomaly detection
-- Kafka-based real-time streaming system
-- MLflow for experiment tracking & model lifecycle
+##  Tech Stack
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-blue)
+![Java](https://img.shields.io/badge/Java-red)
+![C++](https://img.shields.io/badge/C++-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
+![Solidity](https://img.shields.io/badge/Solidity-black)
+
+### AI / ML
+Scikit-learn · Pandas · NumPy · LLMs · RAG · LangGraph · LangSmith · Embeddings
+
+### MLOps / DevOps
+Docker · Kubernetes · MLflow · Jenkins · GitHub Actions · CI/CD
+
+### Backend / Frontend
+FastAPI · Flask · NestJS · Spring Boot · React · Angular
+
+### Databases
+PostgreSQL · ChromaDB (Vector DB)
+
+### Cloud / Tools
+Linux · Git · Vagrant · REST APIs · Microservices
+
+---
+
+##  Featured Projects
+
+###  Second Brain AI Agent (RAG System)
+![AI Project](https://img.shields.io/badge/AI-RAG%20System-purple)
+
+- Built an AI-powered **knowledge management system**
+- Semantic search using **vector embeddings + ChromaDB**
+- LLM-based classification and organization
+- Orchestration using **LangGraph & LangSmith**
+- Full-stack: FastAPI + React
+
+---
+
+###  SentinelML – Real-Time Anomaly Detection
+![MLOps](https://img.shields.io/badge/MLOps-Real%20Time%20Pipeline-orange)
+
+- Real-time **Kafka streaming pipeline**
+- ML-based anomaly detection system
+- Experiment tracking with **MLflow**
 - Dockerized microservices architecture
-- CI/CD automation using Jenkins
+- CI/CD automation with Jenkins
 
 ---
 
-### 🐾 PetSit – Pet Sitting Platform
-- Full-stack platform connecting pet owners and sitters
-- Angular frontend for booking and management
-- NestJS backend with REST APIs
+###  PetSit Platform
+![Web](https://img.shields.io/badge/Web-Full%20Stack-green)
+
+- Pet sitting marketplace platform
+- Angular frontend + NestJS backend
 - PostgreSQL database integration
 
 ---
 
-### 🗳️ Blockchain Voting DApp
-- Decentralized voting system on Ethereum
-- Smart contracts using Solidity
-- Secure and transparent voting logic
-- Dockerized deployment + React frontend
+###  Blockchain Voting DApp
+![Blockchain](https://img.shields.io/badge/Web3-DApp-black)
+
+- Ethereum-based decentralized voting system
+- Smart contracts in Solidity
+- React frontend + Docker deployment
 
 ---
 
-## 💼 Experience
+##  Experience
 
 ### DevOps Intern – Kian Technology
-- Kubernetes deployment with Wazuh SIEM (DaemonSets)
-- Falco integration for runtime security monitoring
-- Helm-based infrastructure automation
+- Kubernetes deployment with **Wazuh SIEM**
+- Runtime security monitoring using **Falco**
+- Infrastructure automation using **Helm**
 
 ### Network Security Intern – STEG
-- Cisco router configuration and network hardening
-- Infrastructure-level network administration
+- Cisco router configuration & network hardening
+- Enterprise network infrastructure management
 
 ---
 
-## 🏆 Activities
-- ACM INSAT – SysAdmin & competitions
-- SecurIT INSAT – CTF player & organizer
-- Hackathons: Lunar Hackathon, B2B Hackathon
-- IEEE CS – Workshops (Docker, Kubernetes, Terraform)
+##  Activities
+
+- ACM INSAT – System Administration & Competitive Programming  
+- SecurIT INSAT – Cybersecurity & CTF Competitions  
+- IEEE Computer Society – Workshops (Docker, Kubernetes, Terraform)  
+- Hackathons: Lunar Hackathon, B2B Hackathon  
 
 ---
 
-## 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/eya-hammar-52b124302/
-- GitHub: https://github.com/eyahammar
-- Email: eya.hammar@insat.ucar.tn
+##  Connect with Me
 
----
-
-⭐ Always learning, building, and exploring AI systems, DevOps, and intelligent automation.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eya%20Hammar-blue?logo=linkedin)](https://www.linkedin.com/in/eya-hammar-52b124302/)  
+[![GitHub](https://img.shields.io/badge/GitHub-eyahammar-black?logo=github)](https://github.com/eyahammar)  
+[![Email](https://img.shields.io/badge/Email-contact%40insat.ucar.tn-red)](mailto:eya.hammar@insat.ucar.tn)
